@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="METI IP360 2026 采用结果中全部游戏类项目摘录，以及已核实的 Steam 与 X 页面。">
+  <title>METI IP360 2026｜游戏相关采用项</title>
+  <style>
+    :root {
+      --ink: #14213d;
+      --muted: #5e6b7d;
+      --paper: #f6f3ed;
+      --surface: #ffffff;
+      --line: #d8dfe7;
+      --accent: #c74634;
+      --accent-soft: #f5e4df;
+      --navy-soft: #e8edf5;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Yu Gothic UI", "Hiragino Sans", "Noto Sans CJK JP", system-ui, sans-serif;
+      line-height: 1.75;
+    }
+    a { color: inherit; }
+    .page-shell { max-width: 1180px; margin: 0 auto; padding: 28px; }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(280px, .75fr);
+      gap: 30px;
+      padding: 44px;
+      background: var(--ink);
+      color: white;
+      border-top: 8px solid var(--accent);
+    }
+    .kicker, .eyebrow {
+      margin: 0 0 8px;
+      color: #f0aa9e;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1 { max-width: 780px; margin: 0; font-size: clamp(34px, 5vw, 64px); line-height: 1.08; letter-spacing: -.035em; }
+    .hero-copy { max-width: 720px; margin: 24px 0 0; color: #dbe4f2; font-size: 16px; }
+    .hero-source { margin: 24px 0 0; font-size: 13px; color: #b9c6d9; }
+    .hero-source a { color: white; text-underline-offset: 3px; }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      align-content: start;
+      gap: 1px;
+      background: rgba(255,255,255,.18);
+      border: 1px solid rgba(255,255,255,.18);
+    }
+    .stat { min-height: 126px; padding: 22px; background: #1c2c4e; }
+    .stat strong { display: block; font-size: 38px; line-height: 1; }
+    .stat span { display: block; margin-top: 10px; color: #bdc9da; font-size: 13px; }
+    .controls {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: grid;
+      grid-template-columns: minmax(220px, 1fr) auto;
+      gap: 14px;
+      padding: 18px 0;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      backdrop-filter: blur(12px);
+    }
+    .search {
+      width: 100%;
+      min-height: 48px;
+      padding: 0 16px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font: inherit;
+    }
+    .toggle {
+      min-height: 48px;
+      padding: 0 18px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .toggle[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: #8f2f23; }
+    .menu-nav {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin: 4px 0 40px;
+    }
+    .filter-button {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 3px 10px;
+      min-height: 82px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      text-align: left;
+      font: inherit;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .filter-button span { color: var(--accent); }
+    .filter-button small { grid-column: 1 / -1; color: var(--muted); font-size: 11px; font-weight: 500; line-height: 1.35; }
+    .filter-button.active { border-color: var(--ink); background: var(--navy-soft); }
+    .menu-section { margin: 0 0 58px; scroll-margin-top: 90px; }
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 0 0 16px;
+      border-bottom: 3px solid var(--ink);
+    }
+    .section-heading .eyebrow { color: var(--accent); }
+    h2 { margin: 0; font-size: clamp(24px, 3vw, 34px); line-height: 1.25; }
+    .section-count { flex: 0 0 auto; font-weight: 800; }
+    .project-list { background: var(--surface); }
+    .project {
+      display: grid;
+      grid-template-columns: 58px minmax(0, 1fr);
+      gap: 22px;
+      padding: 26px 24px;
+      border-bottom: 1px solid var(--line);
+      break-inside: avoid;
+    }
+    .project-index { color: var(--accent); font-size: 22px; font-weight: 900; }
+    .project-topline { display: flex; justify-content: space-between; gap: 20px; }
+    .applicant { margin: 0; font-weight: 800; }
+    .corporate-number { margin: 0; color: var(--muted); font-size: 12px; white-space: nowrap; }
+    h3 { margin: 5px 0 12px; font-size: 20px; line-height: 1.45; }
+    .description { margin: 0; color: #34445a; font-size: 14px; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 4px 12px;
+      border: 1px solid var(--line);
+      font-size: 12px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .link:hover { border-color: var(--ink); }
+    .steam { background: var(--navy-soft); }
+    .x-link { background: #f0f0f0; }
+    .no-link { margin: 14px 0 0; color: #8290a2; font-size: 12px; }
+    .empty {
+      display: none;
+      padding: 40px;
+      background: var(--surface);
+      text-align: center;
+      color: var(--muted);
+    }
+    .methodology {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px;
+      margin-top: 60px;
+      padding: 30px;
+      border-top: 3px solid var(--ink);
+      background: var(--surface);
+    }
+    .methodology h2 { font-size: 20px; }
+    .methodology p, .methodology li { color: var(--muted); font-size: 13px; }
+    .methodology ul { margin: 8px 0 0; padding-left: 20px; }
+    .footer { padding: 30px 0 10px; color: var(--muted); font-size: 12px; text-align: center; }
+    [hidden] { display: none !important; }
+    @media (max-width: 820px) {
+      .page-shell { padding: 14px; }
+      .hero { grid-template-columns: 1fr; padding: 28px; }
+      .menu-nav { grid-template-columns: repeat(2, 1fr); }
+      .project { grid-template-columns: 38px minmax(0, 1fr); padding: 22px 16px; gap: 10px; }
+      .project-topline { display: block; }
+      .corporate-number { white-space: normal; }
+      .methodology { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .controls { grid-template-columns: 1fr; }
+      .menu-nav { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: 1fr 1fr; }
+      .stat { min-height: 108px; padding: 16px; }
+      .stat strong { font-size: 30px; }
+    }
+    @media print {
+      @page { size: A4; margin: 13mm 12mm 15mm; }
+      body { background: white; font-size: 10pt; }
+      .page-shell { max-width: none; padding: 0; }
+      .hero { grid-template-columns: 1.5fr .7fr; padding: 24px; border-top-width: 5px; print-color-adjust: exact; }
+      h1 { font-size: 28pt; }
+      .hero-copy { font-size: 10pt; }
+      .stat { min-height: 82px; padding: 14px; print-color-adjust: exact; }
+      .stat strong { font-size: 24pt; }
+      .controls, .menu-nav { display: none; }
+      .menu-section { margin-bottom: 28px; break-before: page; }
+      .menu-section:first-of-type { break-before: auto; }
+      .section-heading { padding-bottom: 8px; }
+      h2 { font-size: 18pt; }
+      .project { grid-template-columns: 34px minmax(0, 1fr); gap: 10px; padding: 13px 10px; }
+      h3 { font-size: 12pt; margin: 2px 0 5px; }
+      .description { font-size: 8.7pt; line-height: 1.55; }
+      .link { min-height: 0; padding: 2px 7px; font-size: 8pt; }
+      .no-link { font-size: 8pt; }
+      .methodology { break-before: page; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero">
+      <div>
+        <p class="kicker">METI / IP360 — Awarded Projects 2026</p>
+        <h1>游戏相关采用项<br>完整摘录</h1>
+        <p class="hero-copy">从经济产业省「IP360 -Toward 20 Trillion Yen-」2026 年采用结果中，逐菜单筛选所有标注为“ゲーム”的项目。项目说明保留 METI 日文原文，并补充公开检索中能够明确核实的 Steam 与 X 页面。</p>
+        <p class="hero-source">来源：<a href="https://www.meti.go.jp/policy/mono_info_service/contents/2026/saitaku/list.html" target="_blank" rel="noreferrer">経済産業省 採択結果ページ</a><br>METI 页面最终更新：2026-07-22 · 整理日期：2026-07-23</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>43</strong><span>游戏相关项目</span></div>
+        <div class="stat"><strong>7</strong><span>包含游戏项的菜单</span></div>
+        <div class="stat"><strong>18</strong><span>已确认 Steam 页面</span></div>
+        <div class="stat"><strong>36</strong><span>已确认 X 页面</span></div>
+      </div>
+    </header>
+
+    <div class="controls" aria-label="筛选工具">
+      <input class="search" id="search" type="search" placeholder="搜索申请者、项目名或说明…" autocomplete="off">
+      <button class="toggle" id="links-only" type="button" aria-pressed="false">仅看有外部链接</button>
+    </div>
+
+    <nav class="menu-nav" aria-label="菜单筛选">
+      <button class="filter-button active" type="button" data-menu-filter="all">全部<span>43</span><small>显示全部游戏相关项目</small></button>
+      
+      <button class="filter-button" type="button" data-menu-filter="1">
+        Menu 1<span>15</span>
+        <small>IP新規創出支援（スタートアップ支援：創風）</small>
+      </button>
+      <button class="filter-button" type="button" data-menu-filter="2">
+        Menu 2<span>3</span>
+        <small>IP新規創出支援（新規IP企画支援）</small>
+      </button>
+      <button class="filter-button" type="button" data-menu-filter="3">
+        Menu 3<span>7</span>
+        <small>大規模作品製作支援（一般支援）</small>
+      </button>
+      <button class="filter-button" type="button" data-menu-filter="5">
+        Menu 5<span>2</span>
+        <small>流通プラットフォーム拡大支援</small>
+      </button>
+      <button class="filter-button" type="button" data-menu-filter="6">
+        Menu 6<span>7</span>
+        <small>開発プラットフォーム構築支援</small>
+      </button>
+      <button class="filter-button" type="button" data-menu-filter="8">
+        Menu 8<span>7</span>
+        <small>海外展開支援（ローカライズ支援）</small>
+      </button>
+      <button class="filter-button" type="button" data-menu-filter="9">
+        Menu 9<span>2</span>
+        <small>海外展開支援（プロモーション支援）</small>
+      </button>
+    </nav>
+
+    <div id="results">
+      
+      <section class="menu-section" id="menu-1" data-menu-section="1">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MENU 1</p>
+            <h2>IP新規創出支援（スタートアップ支援：創風）</h2>
+          </div>
+          <div class="section-count">15 项</div>
+        </div>
+        <div class="project-list">
+          
+                <article class="project" data-project data-menu="1" data-links="1" data-search="岸 健児 ロクジョーヒトマ現代版リメイク開発事業 2010年代に携帯電話向けに公開した自作インディーゲーム「ロクジョーヒトマ」をベースに、現代のpc・コンソール環境へ最適化したリメイク版を開発する。独自の1bit（橙黒2色）ピクセルアート表現を継承しつつ、演出、アニメーション、操作性、ゲーム進行を再設計し、現代のプレイヤーに向けたアクションアドベンチャーとして完成度を高める。本補助事業により開発体制を強化し、海外言語へのローカライズ、国内外インディーゲーム展示会への出展・プロモーションを行うことで、世界市場での認知拡大と販売機会の創出を目指す。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">01</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">岸 健児</p>
+                      <p class="corporate-number">法人番号：ー</p>
+                    </div>
+                    <h3>ロクジョーヒトマ現代版リメイク開発事業</h3>
+                    <p class="description">2010年代に携帯電話向けに公開した自作インディーゲーム「ロクジョーヒトマ」をベースに、現代のPC・コンソール環境へ最適化したリメイク版を開発する。独自の1bit（橙黒2色）ピクセルアート表現を継承しつつ、演出、アニメーション、操作性、ゲーム進行を再設計し、現代のプレイヤーに向けたアクションアドベンチャーとして完成度を高める。本補助事業により開発体制を強化し、海外言語へのローカライズ、国内外インディーゲーム展示会への出展・プロモーションを行うことで、世界市場での認知拡大と販売機会の創出を目指す。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/m7kenji" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="2" data-search="高荒 大明 jrpgボスラッシュ×メタフィクションゲーム制作 本事業で製作するゲーム「たたかう だけのゲーム」は、コマンドrpgに深いパズル的な楽しみをもたらすと共に、「たたかう」コマンドをゲームの外側まで拡張し分かりやすい驚きも提供する。歴史があり愛好家も世界的に多いjrpgの新たな可能性を開き、外連味のあるメタフィクション要素により目を惹きつけ、jrpgの国際的な存在感を今一度再確認させる事業である。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">02</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">高荒 大明</p>
+                      <p class="corporate-number">法人番号：ー</p>
+                    </div>
+                    <h3>JRPGボスラッシュ×メタフィクションゲーム制作</h3>
+                    <p class="description">本事業で製作するゲーム「たたかう だけのゲーム」は、コマンドRPGに深いパズル的な楽しみをもたらすと共に、「たたかう」コマンドをゲームの外側まで拡張し分かりやすい驚きも提供する。歴史があり愛好家も世界的に多いJRPGの新たな可能性を開き、外連味のあるメタフィクション要素により目を惹きつけ、JRPGの国際的な存在感を今一度再確認させる事業である。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/4902640/Attack_Only/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/HeaviCre" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="1" data-search="株式会社ハンドサム 「にんじんおうこく！」ゲーム開発事業 「にんじんおうこく！」の事業目的は、1時間で遊べる500円のコンパクトな2dパズルプラットフォーマーを開発し、2027年4月にsteamでグローバルリリースすることである。主なターゲットは10〜30代のパズル好きのカジュアル層であり、うさぎの耳を伸ばして謎を解く独自の体験を提供する。本事業では、補助金を活用して開発者が他業務の制約を受けずに開発に専念できる体制を構築し、ゲームの完成度を最大限まで高めることを目指している。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">03</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社ハンドサム</p>
+                      <p class="corporate-number">法人番号：2011001096090</p>
+                    </div>
+                    <h3>「にんじんおうこく！」ゲーム開発事業</h3>
+                    <p class="description">「にんじんおうこく！」の事業目的は、1時間で遊べる500円のコンパクトな2Dパズルプラットフォーマーを開発し、2027年4月にSteamでグローバルリリースすることである。主なターゲットは10〜30代のパズル好きのカジュアル層であり、うさぎの耳を伸ばして謎を解く独自の体験を提供する。本事業では、補助金を活用して開発者が他業務の制約を受けずに開発に専念できる体制を構築し、ゲームの完成度を最大限まで高めることを目指している。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/DonutsHunter" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="1" data-search="むつむつプロジェクト 協力型配達ホラーゲーム「ハコアタマ」の開発 「ハコアタマ」は、頭が荷物の個性的な配達員が怪異の潜む地下シェルターで仲間と協力して配達を完遂する、協力型ホラーゲームの開発・海外展開事業である。荷物に混じった怪異を仕分ける検査、荷物量によるスタミナ管理、荷物を目隠しや障害物として活用する戦術など、配達とホラーが融合した独自設計がゲームの核を成す。目を惹く独自ビジュアルとスリルあるマルチプレイは配信者・vtuberとの親和性が高く、視聴者を巻き込む指数関数的なユーザー獲得と市場拡大が見込まれる。steamにて多言語展開し、新規ipとして国際的なファン基盤と持続的収益モデルを構築する。本事業では新規ipの創出と海外展開に取り組み、日本発コンテンツによる市場拡大と国際競争力強化に寄与する。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">04</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">むつむつプロジェクト</p>
+                      <p class="corporate-number">法人番号：ー</p>
+                    </div>
+                    <h3>協力型配達ホラーゲーム「ハコアタマ」の開発</h3>
+                    <p class="description">「ハコアタマ」は、頭が荷物の個性的な配達員が怪異の潜む地下シェルターで仲間と協力して配達を完遂する、協力型ホラーゲームの開発・海外展開事業である。荷物に混じった怪異を仕分ける検査、荷物量によるスタミナ管理、荷物を目隠しや障害物として活用する戦術など、配達とホラーが融合した独自設計がゲームの核を成す。目を惹く独自ビジュアルとスリルあるマルチプレイは配信者・VTuberとの親和性が高く、視聴者を巻き込む指数関数的なユーザー獲得と市場拡大が見込まれる。Steamにて多言語展開し、新規IPとして国際的なファン基盤と持続的収益モデルを構築する。本事業では新規IPの創出と海外展開に取り組み、日本発コンテンツによる市場拡大と国際競争力強化に寄与する。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/mutsumutsu_dev" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="2" data-search="株式会社ロココ 新作ゲーム「王子さまと妖精」の開発 新作ゲーム「王子さまと妖精」は、感動的なストーリーと絵本風のビジュアルを特徴とするアドベンチャーゲームである。創風第二期に採択された実績を有し、現在は本制作に向けた準備を進めている。本事業の目的は、本制作における量産体制の構築とさらなる品質向上に加え、海外市場への展開施策を講じることで、ビジネスとクリエイティブをより高い次元で両立させることである。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">05</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社ロココ</p>
+                      <p class="corporate-number">法人番号：2010001174550</p>
+                    </div>
+                    <h3>新作ゲーム「王子さまと妖精」の開発</h3>
+                    <p class="description">新作ゲーム「王子さまと妖精」は、感動的なストーリーと絵本風のビジュアルを特徴とするアドベンチャーゲームである。創風第二期に採択された実績を有し、現在は本制作に向けた準備を進めている。本事業の目的は、本制作における量産体制の構築とさらなる品質向上に加え、海外市場への展開施策を講じることで、ビジネスとクリエイティブをより高い次元で両立させることである。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/3839510/The_Perfect_Prince/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/RococoGames" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="2" data-search="株式会社black beard design studio 朱鴉～akegarasu～journey to the underworld 新作ゲーム「朱鴉～akegarasu～ journey to the underworld」は、高速・爽快アクションと高難易度ランゲーム性を融合したハイスピードアクションタイトルである。弊社が培ってきた高品質cg制作のノウハウを活かし、インディーズ作品ながら高水準のグラフィック表現を実現。東京ゲームショウでも高い評価を獲得した。本事業では、リリース後のアップデートや国内外へのプロモーションを強化し、ip価値向上と市場拡大を目指す。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">06</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社Black Beard Design Studio</p>
+                      <p class="corporate-number">法人番号：6013301029164</p>
+                    </div>
+                    <h3>朱鴉～AKEGARASU～Journey to the Underworld</h3>
+                    <p class="description">新作ゲーム「朱鴉～AKEGARASU～ Journey to the Underworld」は、高速・爽快アクションと高難易度ランゲーム性を融合したハイスピードアクションタイトルである。弊社が培ってきた高品質CG制作のノウハウを活かし、インディーズ作品ながら高水準のグラフィック表現を実現。東京ゲームショウでも高い評価を獲得した。本事業では、リリース後のアップデートや国内外へのプロモーションを強化し、IP価値向上と市場拡大を目指す。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/3272710/AKEGARASU_Journey_to_the_Underworld/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/akegarasu_BBDS" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="3" data-search="cocoro software 株式会社 pc向け新作ゲーム「spell fragments」の開発 「spell fragments」は、プレイヤーが自ら魔法を設計し戦略を組み立てるシステムと、ローグライク要素・トレジャーハンティング要素のあるダンジョン探索に加えて、自作魔法を持ち寄る協力マルチプレイを備えた完全新規ipのpcゲームである。オリジナルのキャラクターデザインで、シリーズ展開や他領域でのipビジネスも見据えた「世界中のユーザーに長く愛されるゲーム」を志している。日本発のインディーゲームipとして国際的な認知獲得と収益基盤の確立を目指す。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">07</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">Cocoro Software 株式会社</p>
+                      <p class="corporate-number">法人番号：8012401041597</p>
+                    </div>
+                    <h3>PC向け新作ゲーム「Spell Fragments」の開発</h3>
+                    <p class="description">「Spell Fragments」は、プレイヤーが自ら魔法を設計し戦略を組み立てるシステムと、ローグライク要素・トレジャーハンティング要素のあるダンジョン探索に加えて、自作魔法を持ち寄る協力マルチプレイを備えた完全新規IPのPCゲームである。オリジナルのキャラクターデザインで、シリーズ展開や他領域でのIPビジネスも見据えた「世界中のユーザーに長く愛されるゲーム」を志している。日本発のインディーゲームIPとして国際的な認知獲得と収益基盤の確立を目指す。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/2976030/Spell_Fragments/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/SpellFragments" target="_blank" rel="noreferrer">X（日文）</a><a class="link x-link" href="https://x.com/SpellFragmentsE" target="_blank" rel="noreferrer">X（英文）</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="2" data-search="株式会社 gino 「bless you again」開発事業 この事業はインディーゲームプロジェクト「bless you again」の開発を目的としている。事業の内容は過去に行った2回のプレイテストででた修正すべき点を修正すること、当初から予定していたゲーム内要素を実装すること、そして発売のための最終調整、バグ取りなどを行いユーザーに届けられる状態にすることである。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">08</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社 Gino</p>
+                      <p class="corporate-number">法人番号：9240001060399</p>
+                    </div>
+                    <h3>「Bless You Again」開発事業</h3>
+                    <p class="description">この事業はインディーゲームプロジェクト「Bless You Again」の開発を目的としている。事業の内容は過去に行った2回のプレイテストででた修正すべき点を修正すること、当初から予定していたゲーム内要素を実装すること、そして発売のための最終調整、バグ取りなどを行いユーザーに届けられる状態にすることである。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/3530630/Bless_You_Again/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/projectlilyBYA" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="2" data-search="株式会社 nao games ninja or die 2 die 現在制作中の「ninja or die 2 die」はジャンプだけで移動と攻撃のほとんどを行う独創的なハイスピードアクションゲーム。海外での売り上げが見込めるビジュアル、ゲームシステムを特徴としており、1人で開発する強みを生かしたフットワークでシリーズ化・メディア展開を見据えたブランド価値の向上を目指す。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">09</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社 Nao Games</p>
+                      <p class="corporate-number">法人番号：1120001245663</p>
+                    </div>
+                    <h3>Ninja or Die 2 Die</h3>
+                    <p class="description">現在制作中の「Ninja or Die 2 Die」はジャンプだけで移動と攻撃のほとんどを行う独創的なハイスピードアクションゲーム。海外での売り上げが見込めるビジュアル、ゲームシステムを特徴としており、1人で開発する強みを生かしたフットワークでシリーズ化・メディア展開を見据えたブランド価値の向上を目指す。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/4165860/Ninja_or_Die_2_Die/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/nao_peca" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="1" data-search="nerdy penguin project pet 「project pet」は、ペットの世話と観察を繰り返す中で、その存在が徐々に異形へと変化していく育成観察型ホラーゲームである。プレイヤーは餌やりや「けんさ」によって身体の異常を見極め、「しょち」を選択するが、その判断は常に正しいとは限らず、体験に継続的な緊張感を生む構造となっている。さらにその“異変探し”の要素は配信との親和性が高く、視聴者とともに状況を読み解く参加型コンテンツとして拡散が期待できる。配信を通じてリアルタイムに共有・議論される設計により、地域を問わずユーザー間での自発的な拡散が期待できる。可愛さと不気味さを併せ持つキャラクター性に加え、状態変化や異変といったゲーム要素を活かしたギミック性の高い商品展開が可能であり、ipとして多面的な収益機会を創出できる。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">10</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">NERDY PENGUIN</p>
+                      <p class="corporate-number">法人番号：ー</p>
+                    </div>
+                    <h3>Project PET</h3>
+                    <p class="description">「Project PET」は、ペットの世話と観察を繰り返す中で、その存在が徐々に異形へと変化していく育成観察型ホラーゲームである。プレイヤーは餌やりや「けんさ」によって身体の異常を見極め、「しょち」を選択するが、その判断は常に正しいとは限らず、体験に継続的な緊張感を生む構造となっている。さらにその“異変探し”の要素は配信との親和性が高く、視聴者とともに状況を読み解く参加型コンテンツとして拡散が期待できる。配信を通じてリアルタイムに共有・議論される設計により、地域を問わずユーザー間での自発的な拡散が期待できる。可愛さと不気味さを併せ持つキャラクター性に加え、状態変化や異変といったゲーム要素を活かしたギミック性の高い商品展開が可能であり、IPとして多面的な収益機会を創出できる。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/nerdypenguin019" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="2" data-search="prank maker haunted streamer 新規ゲームip「haunted streamer」の開発・海外展開を目指すプロジェクトである。本作は、配信者となり日本の心霊スポットを探索し、生配信で反響や収益を獲得するホラーアドベンチャー／シミュレーターである。2027年のリリースを目標に、コア開発から多言語ローカライズ、国際展示会への出展までを実施する。日本の配信文化を活かした独自のゲーム体験を創出し、prank makerを中核とした体制で、海外4ヶ国以上での展開を通じて、グローバル市場における日本発コンテンツの売上拡大とip基盤の確立に貢献する。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">11</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">Prank Maker</p>
+                      <p class="corporate-number">法人番号：ー</p>
+                    </div>
+                    <h3>Haunted Streamer</h3>
+                    <p class="description">新規ゲームIP「HAUNTED STREAMER」の開発・海外展開を目指すプロジェクトである。本作は、配信者となり日本の心霊スポットを探索し、生配信で反響や収益を獲得するホラーアドベンチャー／シミュレーターである。2027年のリリースを目標に、コア開発から多言語ローカライズ、国際展示会への出展までを実施する。日本の配信文化を活かした独自のゲーム体験を創出し、Prank Makerを中核とした体制で、海外4ヶ国以上での展開を通じて、グローバル市場における日本発コンテンツの売上拡大とIP基盤の確立に貢献する。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/3234690/HAUNTED_STREAMER/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/PRANK_MAKER05" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="2" data-search="puqu tete 本事業では、物理演算による両腕操作を特徴とした高難度クライミングアクションゲーム「tete」を開発し、国内発の新規ゲームipとして事業化することを目的とする。独自の操作体験を核に、探索、謎解き、隠し要素、巨大生物などのコンテンツを拡充し、プレイヤーの継続的な関心を生む作品へと磨き込む。あわせて、3dモデル、音楽、各種アセットの制作・導入を行い、販売に向けた品質向上とプロモーション基盤の整備を進める。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">12</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">puqu</p>
+                      <p class="corporate-number">法人番号：ー</p>
+                    </div>
+                    <h3>TETE</h3>
+                    <p class="description">本事業では、物理演算による両腕操作を特徴とした高難度クライミングアクションゲーム「TETE」を開発し、国内発の新規ゲームIPとして事業化することを目的とする。独自の操作体験を核に、探索、謎解き、隠し要素、巨大生物などのコンテンツを拡充し、プレイヤーの継続的な関心を生む作品へと磨き込む。あわせて、3Dモデル、音楽、各種アセットの制作・導入を行い、販売に向けた品質向上とプロモーション基盤の整備を進める。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/4443420/TETE/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/Whalebone_lab" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="2" data-search="rabbit trigger death a live 新作ゲーム「death a live」は、音楽・sns・ヤンデレを核に、感情コントロールを軸とした3dリズムアクションadvを開発する事業である。会話選択、sns投稿、ヤンデレ値、各種パラメータを連動させ、リズムゲームとナラティブadvを組み合わせた独自の体験を制作する。pc/steamでの国内外同時展開を目指し、パブリッシャーと連携し、楽曲、キャラクター展開なども視野に入れ取り組む。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">13</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">Rabbit Trigger</p>
+                      <p class="corporate-number">法人番号：ー</p>
+                    </div>
+                    <h3>DEATH A LIVE</h3>
+                    <p class="description">新作ゲーム「DEATH A LIVE」は、音楽・SNS・ヤンデレを核に、感情コントロールを軸とした3DリズムアクションADVを開発する事業である。会話選択、SNS投稿、ヤンデレ値、各種パラメータを連動させ、リズムゲームとナラティブADVを組み合わせた独自の体験を制作する。PC/Steamでの国内外同時展開を目指し、パブリッシャーと連携し、楽曲、キャラクター展開なども視野に入れ取り組む。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/4365180/DEATH_A_LIVE/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/RabbitTrigger6" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="2" data-search="studio909合同会社 「クワイエット急行909号室」の開発 自社ip「クワイエット急行909号室」において、北米市場を中心とした世界市場で通用する品質を実現するため、ゲームデザインの再設計とブラッシュアップを実施する。あわせて、法人としての運営基盤および持続的な開発体制を確立し、本プロジェクトの事業化を推進する。これにより、高品質なコンテンツを生み出すスタートアップとして国際的な競争力を強化し、長期的かつ持続可能な事業展開を目指す。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">14</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">STUDIO909合同会社</p>
+                      <p class="corporate-number">法人番号：8030003028193</p>
+                    </div>
+                    <h3>「クワイエット急行909号室」の開発</h3>
+                    <p class="description">自社IP「クワイエット急行909号室」において、北米市場を中心とした世界市場で通用する品質を実現するため、ゲームデザインの再設計とブラッシュアップを実施する。あわせて、法人としての運営基盤および持続的な開発体制を確立し、本プロジェクトの事業化を推進する。これにより、高品質なコンテンツを生み出すスタートアップとして国際的な競争力を強化し、長期的かつ持続可能な事業展開を目指す。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/3962240/Quiet_Express_Cabin_909/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/STUDIO909info" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="1" data-links="1" data-search="zaki ponkots ponkotsというタイトルのゲームの制作。ponkotsは3人～8人で遊ぶ事が可能な、協力型の2dゲームである。友人との、楽しい時間と体験と思い出を作る為に制作されている。プラットフォームとしては主にsteamを活用し、販売予定。 ip新規創出支援（スタートアップ支援：創風）">
+                  <div class="project-index">15</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">ZAKI</p>
+                      <p class="corporate-number">法人番号：ー</p>
+                    </div>
+                    <h3>PONKOTS</h3>
+                    <p class="description">PONKOTSというタイトルのゲームの制作。PONKOTSは3人～8人で遊ぶ事が可能な、協力型の2Dゲームである。友人との、楽しい時間と体験と思い出を作る為に制作されている。プラットフォームとしては主にSteamを活用し、販売予定。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/3553710/PONKOTS/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            
+                          </div>
+                  </div>
+                </article>
+        </div>
+      </section>
+      <section class="menu-section" id="menu-2" data-menu-section="2">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MENU 2</p>
+            <h2>IP新規創出支援（新規IP企画支援）</h2>
+          </div>
+          <div class="section-count">3 项</div>
+        </div>
+        <div class="project-list">
+          
+                <article class="project" data-project data-menu="2" data-links="1" data-search="株式会社アドグローブ 新作ゲームの開発 「ender lilies」を手掛けた実績を持つチームが、新しい表現手法にて革新的な新規ipのゲームを開発する。既存アクションとは一線を画す独自のゲームデザインにより、国内外のコアゲーマー市場での差別化を図る。本補助金によりプリプロダクションへの投資を拡充し、日本発高品質ipの創出と海外展開に貢献する。 ip新規創出支援（新規ip企画支援）">
+                  <div class="project-index">01</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社アドグローブ</p>
+                      <p class="corporate-number">法人番号：4011001070985</p>
+                    </div>
+                    <h3>新作ゲームの開発</h3>
+                    <p class="description">「ENDER LILIES」を手掛けた実績を持つチームが、新しい表現手法にて革新的な新規IPのゲームを開発する。既存アクションとは一線を画す独自のゲームデザインにより、国内外のコアゲーマー市場での差別化を図る。本補助金によりプリプロダクションへの投資を拡充し、日本発高品質IPの創出と海外展開に貢献する。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/adglobe_jp" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="2" data-links="0" data-search="株式会社フレイムハーツ プロジェクトtm 国内ゲーム産業全体の活性化に貢献することを目指して、日本製ゲームの黄金期を築いたメンバーによる新感覚で高品質なインディーズゲームを開発。補助金によって高品質なプロトタイプを制作することで国内外の注目を集め、より大規模に開発を進めるための機会創出を行い、最終的にミリオンタイトルへの昇華、日本のゲーム市場を活性化させる事を目指す。 ip新規創出支援（新規ip企画支援）">
+                  <div class="project-index">02</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社フレイムハーツ</p>
+                      <p class="corporate-number">法人番号：5010401089800</p>
+                    </div>
+                    <h3>プロジェクトTM</h3>
+                    <p class="description">国内ゲーム産業全体の活性化に貢献することを目指して、日本製ゲームの黄金期を築いたメンバーによる新感覚で高品質なインディーズゲームを開発。補助金によって高品質なプロトタイプを制作することで国内外の注目を集め、より大規模に開発を進めるための機会創出を行い、最終的にミリオンタイトルへの昇華、日本のゲーム市場を活性化させる事を目指す。</p>
+                    <p class="no-link">未找到可确认的 Steam / X 页面</p>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="2" data-links="0" data-search="株式会社tvt 新作ゲームvertical slice版開発事業 新作ゲームの企画・開発を進めており、世界中のユーザーに向けた新たなゲーム体験の創出を目指す。 ip新規創出支援（新規ip企画支援）">
+                  <div class="project-index">03</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社TVT</p>
+                      <p class="corporate-number">法人番号：9011001126221</p>
+                    </div>
+                    <h3>新作ゲームVertical Slice版開発事業</h3>
+                    <p class="description">新作ゲームの企画・開発を進めており、世界中のユーザーに向けた新たなゲーム体験の創出を目指す。</p>
+                    <p class="no-link">未找到可确认的 Steam / X 页面</p>
+                  </div>
+                </article>
+        </div>
+      </section>
+      <section class="menu-section" id="menu-3" data-menu-section="3">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MENU 3</p>
+            <h2>大規模作品製作支援（一般支援）</h2>
+          </div>
+          <div class="section-count">7 项</div>
+        </div>
+        <div class="project-list">
+          
+                <article class="project" data-project data-menu="3" data-links="1" data-search="アークシステムワークス株式会社 セルルック3dアニメーションによる対戦格闘ゲームのグローバル展開事業 本事業の目的は、当社独自の3dアニメ表現を昇華させた新規ipによる対戦格闘ゲームを全世界へ展開し、独立したipホルダーとしての国際競争力を確立することである。革新的なシステムでコア層からカジュアル層まで市場を広げ、ip全体の長期的価値を構築する。戦略の柱として、全主要プラットフォームへの同時展開、多言語フルローカライズ、映像作品の統合を行う。さらに、eスポーツ大会の運営や初心者支援といった多角的なコミュニティ施策を展開し、ユーザーの熱量を拡大させる。本補助金を活用し、日本発の表現力で世界市場でのプレゼンスを盤石にし、「ジャパン・ブランド」の評価を揺るぎないものにする。 大規模作品製作支援（一般支援）">
+                  <div class="project-index">01</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">アークシステムワークス株式会社</p>
+                      <p class="corporate-number">法人番号：5020001019297</p>
+                    </div>
+                    <h3>セルルック3Dアニメーションによる対戦格闘ゲームのグローバル展開事業</h3>
+                    <p class="description">本事業の目的は、当社独自の3Dアニメ表現を昇華させた新規IPによる対戦格闘ゲームを全世界へ展開し、独立したIPホルダーとしての国際競争力を確立することである。革新的なシステムでコア層からカジュアル層まで市場を広げ、IP全体の長期的価値を構築する。戦略の柱として、全主要プラットフォームへの同時展開、多言語フルローカライズ、映像作品の統合を行う。さらに、eスポーツ大会の運営や初心者支援といった多角的なコミュニティ施策を展開し、ユーザーの熱量を拡大させる。本補助金を活用し、日本発の表現力で世界市場でのプレゼンスを盤石にし、「ジャパン・ブランド」の評価を揺るぎないものにする。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/ARCSY_Event" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="3" data-links="0" data-search="株式会社アプリボット プロジェクトneedle 新規ゲームip「プロジェクトneedle(仮)」を開発し、世界で通用する日本発ipの創出を目指す事業。日本史をベースとした独自の世界観のもと、新規性の高いアクションゲームをpc・家庭用ゲーム機向けに展開する。多言語ローカライズや海外イベント出展を通じて海外販路を開拓し、グローバルヒットを狙う。 大規模作品製作支援（一般支援）">
+                  <div class="project-index">02</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社アプリボット</p>
+                      <p class="corporate-number">法人番号：3011001065846</p>
+                    </div>
+                    <h3>プロジェクトNeedle</h3>
+                    <p class="description">新規ゲームIP「プロジェクトNeedle(仮)」を開発し、世界で通用する日本発IPの創出を目指す事業。日本史をベースとした独自の世界観のもと、新規性の高いアクションゲームをPC・家庭用ゲーム機向けに展開する。多言語ローカライズや海外イベント出展を通じて海外販路を開拓し、グローバルヒットを狙う。</p>
+                    <p class="no-link">未找到可确认的 Steam / X 页面</p>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="3" data-links="0" data-search="株式会社コーエーテクモゲームス 新作ゲーム「fuji（仮）」の開発 コーエーテクモゲームスの得意とするオリエンタル表現・アクションゲームの知見を武器に完全新規ipとなるゲームタイトルを開発し、ワールドワイドでのヒット及びゲームを起点とした幅広いip展開を狙う。 大規模作品製作支援（一般支援）">
+                  <div class="project-index">03</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社コーエーテクモゲームス</p>
+                      <p class="corporate-number">法人番号：1020001020127</p>
+                    </div>
+                    <h3>新作ゲーム「FUJI（仮）」の開発</h3>
+                    <p class="description">コーエーテクモゲームスの得意とするオリエンタル表現・アクションゲームの知見を武器に完全新規IPとなるゲームタイトルを開発し、ワールドワイドでのヒット及びゲームを起点とした幅広いIP展開を狙う。</p>
+                    <p class="no-link">未找到可确认的 Steam / X 页面</p>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="3" data-links="1" data-search="株式会社コナミデジタルエンタテインメント 新規コンソールゲームプロジェクト 本プロジェクトでは、日本国内だけでなくグローバル市場での展開を見据えた新規コンソールゲームタイトルの開発を推進している。日本発のコンテンツとして、国内外の幅広いお客様に楽しんでいただける作品を目指す。 大規模作品製作支援（一般支援）">
+                  <div class="project-index">04</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社コナミデジタルエンタテインメント</p>
+                      <p class="corporate-number">法人番号：6010401061171</p>
+                    </div>
+                    <h3>新規コンソールゲームプロジェクト</h3>
+                    <p class="description">本プロジェクトでは、日本国内だけでなくグローバル市場での展開を見据えた新規コンソールゲームタイトルの開発を推進している。日本発のコンテンツとして、国内外の幅広いお客様に楽しんでいただける作品を目指す。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/KONAMI573ch" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="3" data-links="1" data-search="株式会社スクウェア・エニックス 新規ゲーム開発 海外市場向けに対応言語の追加およびローカライズを実施し、レビューを通じた品質改善を行う。 大規模作品製作支援（一般支援）">
+                  <div class="project-index">05</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社スクウェア・エニックス</p>
+                      <p class="corporate-number">法人番号：5011001058146</p>
+                    </div>
+                    <h3>新規ゲーム開発</h3>
+                    <p class="description">海外市場向けに対応言語の追加およびローカライズを実施し、レビューを通じた品質改善を行う。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/squareenix_jp" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="3" data-links="1" data-search="株式会社セガ 新規ゲームの開発 本事業は、株式会社セガが有する開発力とグローバル展開実績を活かし、ゲーム作品「virtua fighter crossroads」の製作・開発を対象として、大規模ゲーム作品の製作・開発を行うものである。本作品においては、最新技術を活用した高品質なゲーム体験と、継続的な運営を可能とする設計を通じ、世界市場での長期的なip価値創出を目指す。また、グローバル配信・ローカライズ・プロモーションを一体的に推進し、日本発コンテンツの国際競争力を強化することで、海外市場拡大および持続的な投資循環の確立に貢献する。 大規模作品製作支援（一般支援）">
+                  <div class="project-index">06</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社セガ</p>
+                      <p class="corporate-number">法人番号：4010801006141</p>
+                    </div>
+                    <h3>新規ゲームの開発</h3>
+                    <p class="description">本事業は、株式会社セガが有する開発力とグローバル展開実績を活かし、ゲーム作品「VIRTUA FIGHTER CROSSROADS」の製作・開発を対象として、大規模ゲーム作品の製作・開発を行うものである。本作品においては、最新技術を活用した高品質なゲーム体験と、継続的な運営を可能とする設計を通じ、世界市場での長期的なIP価値創出を目指す。また、グローバル配信・ローカライズ・プロモーションを一体的に推進し、日本発コンテンツの国際競争力を強化することで、海外市場拡大および持続的な投資循環の確立に貢献する。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/VFCROSSROADS" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="3" data-links="1" data-search="株式会社ディー・エヌ・エー 北米市場を主戦場とする新規モバイルゲーム（ソフトローンチ型）の開発・グローバル展開事業 北米をはじめとするグローバル市場で、日本発のヒットタイトルを創出する。当社は数年来、グローバルでのモバイルゲームの成功事例とその開発スタイルの違いを分析し、これを取り込むべく自社投資を重ねてきた。本事業では従来の大規模開発とは異なる新たな開発ラインを組成し、「ソフトローンチ（多打席検証型アジャイル開発）」の開発スタイルでヒット作の創出を狙う。新たな開発スタイルを用いて、北米を中心としたグローバル市場に適合したゲームサイクルの実現を目的とする。グローバル標準の手法に日本の強みである創造性を融合し、持続的な収益基盤を構築する。本取組はip360の方針に基づき外貨獲得を目指す。 大規模作品製作支援（一般支援）">
+                  <div class="project-index">07</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社ディー・エヌ・エー</p>
+                      <p class="corporate-number">法人番号：4011001032721</p>
+                    </div>
+                    <h3>北米市場を主戦場とする新規モバイルゲーム（ソフトローンチ型）の開発・グローバル展開事業</h3>
+                    <p class="description">北米をはじめとするグローバル市場で、日本発のヒットタイトルを創出する。当社は数年来、グローバルでのモバイルゲームの成功事例とその開発スタイルの違いを分析し、これを取り込むべく自社投資を重ねてきた。本事業では従来の大規模開発とは異なる新たな開発ラインを組成し、「ソフトローンチ（多打席検証型アジャイル開発）」の開発スタイルでヒット作の創出を狙う。新たな開発スタイルを用いて、北米を中心としたグローバル市場に適合したゲームサイクルの実現を目的とする。グローバル標準の手法に日本の強みである創造性を融合し、持続的な収益基盤を構築する。本取組はIP360の方針に基づき外貨獲得を目指す。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/DeNAPR" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+        </div>
+      </section>
+      <section class="menu-section" id="menu-5" data-menu-section="5">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MENU 5</p>
+            <h2>流通プラットフォーム拡大支援</h2>
+          </div>
+          <div class="section-count">2 项</div>
+        </div>
+        <div class="project-list">
+          
+                <article class="project" data-project data-menu="5" data-links="1" data-search="株式会社ゲームエイト game8 海外流通拡大事業 本事業は、日本で生まれたゲームipの魅力を世界のゲームユーザーへ届け、海外展開を後押しする取組である。 当社は、国内最大級のゲーム攻略メディア「game8（game8.jp ）」と海外向け「英語版game8（game8.co ）」を運営しており、本事業では、英語版game8を日本発ゲームipの国際的な流通プラットフォームと位置付け、日本のゲームタイトルを紹介する英語特集記事の発信、海外向けプロモーション広告の展開、他の流通プラットフォームとの相互送客を組み合わせて実施する。 これにより、海外ゲームユーザーへのリーチと定着を拡大し、日本発ゲームipの認知度向上と海外市場での新たな収益機会を創出することで、ゲームパブリッシャーの海外展開を支援する。 流通プラットフォーム拡大支援">
+                  <div class="project-index">01</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社ゲームエイト</p>
+                      <p class="corporate-number">法人番号：2011001101362</p>
+                    </div>
+                    <h3>Game8 海外流通拡大事業</h3>
+                    <p class="description">本事業は、日本で生まれたゲームIPの魅力を世界のゲームユーザーへ届け、海外展開を後押しする取組である。 当社は、国内最大級のゲーム攻略メディア「Game8（game8.jp ）」と海外向け「英語版Game8（game8.co ）」を運営しており、本事業では、英語版Game8を日本発ゲームIPの国際的な流通プラットフォームと位置付け、日本のゲームタイトルを紹介する英語特集記事の発信、海外向けプロモーション広告の展開、他の流通プラットフォームとの相互送客を組み合わせて実施する。 これにより、海外ゲームユーザーへのリーチと定着を拡大し、日本発ゲームIPの認知度向上と海外市場での新たな収益機会を創出することで、ゲームパブリッシャーの海外展開を支援する。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/game8jp" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="5" data-links="1" data-search="株式会社サンリオ 自社ipを活用したバーチャル空間コンテンツのグローバル展開強化事業 本事業では、自社ipを活用し、バーチャル空間上で展開するコンテンツについて、グローバル市場に向けたコンテンツ供給の拡大と、国内外を含むファン層の拡充を図る。対象地域の言語・文化に応じたローカライズおよびプロモーションを実施し、国内外ユーザーとの接点拡大、認知向上、利用促進を通じて、日本発コンテンツのグローバル展開を推進する。 流通プラットフォーム拡大支援">
+                  <div class="project-index">02</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社サンリオ</p>
+                      <p class="corporate-number">法人番号：5010701003956</p>
+                    </div>
+                    <h3>自社IPを活用したバーチャル空間コンテンツのグローバル展開強化事業</h3>
+                    <p class="description">本事業では、自社IPを活用し、バーチャル空間上で展開するコンテンツについて、グローバル市場に向けたコンテンツ供給の拡大と、国内外を含むファン層の拡充を図る。対象地域の言語・文化に応じたローカライズおよびプロモーションを実施し、国内外ユーザーとの接点拡大、認知向上、利用促進を通じて、日本発コンテンツのグローバル展開を推進する。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/SANRIO_Vfes" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+        </div>
+      </section>
+      <section class="menu-section" id="menu-6" data-menu-section="6">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MENU 6</p>
+            <h2>開発プラットフォーム構築支援</h2>
+          </div>
+          <div class="section-count">7 项</div>
+        </div>
+        <div class="project-list">
+          
+                <article class="project" data-project data-menu="6" data-links="1" data-search="株式会社スクウェア・エニックス ai駆動型品質チェックプラットフォーム 本事業は、ai技術を統合した次世代品質チェックプラットフォームとして、aiを利用してテスト設計から、qaの自動プレイ、グラフィックス不具合の検出、テキストチェックまでを一気通貫で自動化する基盤を構築するものとなります。 開発プラットフォーム構築支援">
+                  <div class="project-index">01</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社スクウェア・エニックス</p>
+                      <p class="corporate-number">法人番号：5011001058146</p>
+                    </div>
+                    <h3>AI駆動型品質チェックプラットフォーム</h3>
+                    <p class="description">本事業は、AI技術を統合した次世代品質チェックプラットフォームとして、AIを利用してテスト設計から、QAの自動プレイ、グラフィックス不具合の検出、テキストチェックまでを一気通貫で自動化する基盤を構築するものとなります。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/squareenix_jp" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="6" data-links="1" data-search="株式会社バンダイナムコエンターテインメント project isp（仮） メタバースやデジタルツインを中心とした三次元空間開発の技術資産をプラグイン化し、aiを活用した開発支援機能を備える共通基盤を構築する。資産の再利用による開発効率化を図り、自社利用に加え外部提供も視野に入れ、幅広い活用を目指す。 開発プラットフォーム構築支援">
+                  <div class="project-index">02</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社バンダイナムコエンターテインメント</p>
+                      <p class="corporate-number">法人番号：7010701019273</p>
+                    </div>
+                    <h3>Project ISP（仮）</h3>
+                    <p class="description">メタバースやデジタルツインを中心とした三次元空間開発の技術資産をプラグイン化し、AIを活用した開発支援機能を備える共通基盤を構築する。資産の再利用による開発効率化を図り、自社利用に加え外部提供も視野に入れ、幅広い活用を目指す。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/bnei876" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="6" data-links="0" data-search="株式会社ahiru orochiエンジンのオープン化 国産ゲームエンジン「orochi5」をオープン化し、ai技術を統合した開発プラットフォームとして再構築することで、国内ゲーム産業の競争力強化を目的とする。 開発プラットフォーム構築支援">
+                  <div class="project-index">03</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社AHIRU</p>
+                      <p class="corporate-number">法人番号：6120001183041</p>
+                    </div>
+                    <h3>OROCHIエンジンのオープン化</h3>
+                    <p class="description">国産ゲームエンジン「OROCHI5」をオープン化し、AI技術を統合した開発プラットフォームとして再構築することで、国内ゲーム産業の競争力強化を目的とする。</p>
+                    <p class="no-link">未找到可确认的 Steam / X 页面</p>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="6" data-links="1" data-search="株式会社bufff カジュアルゲーム特化型 開発プラットフォーム「jammm」構築事業 jammmは、非エンジニアでもスマートフォン上でカジュアルゲームを制作・公開・共有できる日本発のugcゲーム開発プラットフォームである。テンプレート型ugcゲームと完成型カジュアルゲームの双方を流通させ、モデレーション、レコメンド、コミュニティ、クリエイター収益分配を一体実装することで、創作人口の拡大、ip接触時間の増加、海外展開可能なゲーム文化の基盤形成を目指す。 開発プラットフォーム構築支援">
+                  <div class="project-index">04</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社Bufff</p>
+                      <p class="corporate-number">法人番号：7010401175549</p>
+                    </div>
+                    <h3>カジュアルゲーム特化型 開発プラットフォーム「JAMMM」構築事業</h3>
+                    <p class="description">JAMMMは、非エンジニアでもスマートフォン上でカジュアルゲームを制作・公開・共有できる日本発のUGCゲーム開発プラットフォームである。テンプレート型UGCゲームと完成型カジュアルゲームの双方を流通させ、モデレーション、レコメンド、コミュニティ、クリエイター収益分配を一体実装することで、創作人口の拡大、IP接触時間の増加、海外展開可能なゲーム文化の基盤形成を目指す。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/Bufff_OFFICIAL" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="6" data-links="0" data-search="mantra株式会社 媒体横断型ローカライゼーション基盤の開発 マンガ翻訳で培ったai翻訳・品質管理技術を基盤に、ゲーム・映像・小説等へ展開するエンタメローカライゼーション基盤を構築。高品質・短納期・多言語対応で、日本発コンテンツの海外展開を加速する。 開発プラットフォーム構築支援">
+                  <div class="project-index">05</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">Mantra株式会社</p>
+                      <p class="corporate-number">法人番号：4011801037218</p>
+                    </div>
+                    <h3>媒体横断型ローカライゼーション基盤の開発</h3>
+                    <p class="description">マンガ翻訳で培ったAI翻訳・品質管理技術を基盤に、ゲーム・映像・小説等へ展開するエンタメローカライゼーション基盤を構築。高品質・短納期・多言語対応で、日本発コンテンツの海外展開を加速する。</p>
+                    <p class="no-link">未找到可确认的 Steam / X 页面</p>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="6" data-links="1" data-search="note株式会社 物語ipの展開機会を広げる新たな制作モデル構築事業 物語ipをゲームとして発表・展開しやすくするための、制作に関わるさまざまな工程にaiを組み込んだ、高効率な制作ワークフローを取り入れた開発プラットフォームのあり方の検証を行い、構築を行う事業。 開発プラットフォーム構築支援">
+                  <div class="project-index">06</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">note株式会社</p>
+                      <p class="corporate-number">法人番号：3011001071811</p>
+                    </div>
+                    <h3>物語IPの展開機会を広げる新たな制作モデル構築事業</h3>
+                    <p class="description">物語IPをゲームとして発表・展開しやすくするための、制作に関わるさまざまな工程にAIを組み込んだ、高効率な制作ワークフローを取り入れた開発プラットフォームのあり方の検証を行い、構築を行う事業。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/note_corp" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="6" data-links="1" data-search="ntt西日本株式会社 実演家公認ai音声とトラスト技術を核としたゲーム向け多言語音声アセット活用プラットフォーム 実演家公認ai音声とトラスト技術により、翻訳・音声生成・監修・真正性担保・権利管理を一体化した、ゲーム向け多言語音声アセット活用基盤を開発。日本語原版に紐づく多言語ai音声の再利用を可能にし、日本発ゲームipの海外展開力を強化する。 開発プラットフォーム構築支援">
+                  <div class="project-index">07</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">NTT西日本株式会社</p>
+                      <p class="corporate-number">法人番号：7120001077523</p>
+                    </div>
+                    <h3>実演家公認AI音声とトラスト技術を核としたゲーム向け多言語音声アセット活用プラットフォーム</h3>
+                    <p class="description">実演家公認AI音声とトラスト技術により、翻訳・音声生成・監修・真正性担保・権利管理を一体化した、ゲーム向け多言語音声アセット活用基盤を開発。日本語原版に紐づく多言語AI音声の再利用を可能にし、日本発ゲームIPの海外展開力を強化する。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/NTTWestOfficial" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+        </div>
+      </section>
+      <section class="menu-section" id="menu-8" data-menu-section="8">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MENU 8</p>
+            <h2>海外展開支援（ローカライズ支援）</h2>
+          </div>
+          <div class="section-count">7 项</div>
+        </div>
+        <div class="project-list">
+          
+                <article class="project" data-project data-menu="8" data-links="4" data-search="京楽ピクチャーズ．株式会社 パズルゲーム「q」シリーズのアジア市場向け 多言語ローカライズ事業 モバイル版「q」は、国内で1000万dl突破の物理法則が働く空間で出されるお題に対して、プレイヤーが画面に何かを描くことにより解決していくというステージクリア型の物理演算パズルゲーム。その「q」シリーズである「q2」、「vtuberのq」、「q remastered」を海外展開し、海外でのip価値創出、収益モデル構築、市場拡大を目的とする 海外展開支援（ローカライズ支援）">
+                  <div class="project-index">01</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">京楽ピクチャーズ．株式会社</p>
+                      <p class="corporate-number">法人番号：5011001059409</p>
+                    </div>
+                    <h3>パズルゲーム「Q」シリーズのアジア市場向け 多言語ローカライズ事業</h3>
+                    <p class="description">モバイル版「Q」は、国内で1000万DL突破の物理法則が働く空間で出されるお題に対して、プレイヤーが画面に何かを描くことにより解決していくというステージクリア型の物理演算パズルゲーム。その「Q」シリーズである「Q2」、「VtuberのQ」、「Q Remastered」を海外展開し、海外でのIP価値創出、収益モデル構築、市場拡大を目的とする</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/2357950/Q2_HUMANITY/" target="_blank" rel="noreferrer">Steam · Q2 HUMANITY</a><a class="link steam" href="https://store.steampowered.com/app/3502720/VTuberQ/" target="_blank" rel="noreferrer">Steam · VTuberのQ</a><a class="link steam" href="https://store.steampowered.com/app/2246110/Q_REMASTERED/" target="_blank" rel="noreferrer">Steam · Q REMASTERED</a>
+                            <a class="link x-link" href="https://x.com/QKousiki" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="8" data-links="0" data-search="株式会社ネットワークソフト 新作ゲーム「magialink」の海外ローカライズ事業 新作ゲーム「magialink」を英・中・韓・仏・独・西語へローカライズし、非英語圏ユーザーの獲得と継続率・課金率を高め、海外市場での安定収益基盤を構築する。 海外展開支援（ローカライズ支援）">
+                  <div class="project-index">02</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社ネットワークソフト</p>
+                      <p class="corporate-number">法人番号：1010601043354</p>
+                    </div>
+                    <h3>新作ゲーム「MagiaLink」の海外ローカライズ事業</h3>
+                    <p class="description">新作ゲーム「MagiaLink」を英・中・韓・仏・独・西語へローカライズし、非英語圏ユーザーの獲得と継続率・課金率を高め、海外市場での安定収益基盤を構築する。</p>
+                    <p class="no-link">未找到可确认的 Steam / X 页面</p>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="8" data-links="2" data-search="株式会社ビットグルーヴ ゲームソフト「astro loopers」のローカライズ astro loopers は、3次元化した倉庫番パズルに「タイムループ」と「キャラクタースキル」を融合させた新感覚パズルゲームです。国内外のpc市場に向けてip価値創出と持続的収益モデルを構築し、国際競争力強化に寄与します。 海外展開支援（ローカライズ支援）">
+                  <div class="project-index">03</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社ビットグルーヴ</p>
+                      <p class="corporate-number">法人番号：8130001047846</p>
+                    </div>
+                    <h3>ゲームソフト「Astro Loopers」のローカライズ</h3>
+                    <p class="description">Astro Loopers は、3次元化した倉庫番パズルに「タイムループ」と「キャラクタースキル」を融合させた新感覚パズルゲームです。国内外のPC市場に向けてIP価値創出と持続的収益モデルを構築し、国際競争力強化に寄与します。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/3988560/Astro_Loopers/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/BITGROOVE_INFO" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="8" data-links="1" data-search="株式会社フリースタイル オバケイドロ2ローカライズ事業 本事業の目的は、ローカライズ範囲を拡大し、非英語圏ユーザーへ最適化されたプレイ体験を提供することで非英語圏の主要市場（欧州・東アジア）のファミリー層を確実に取り込むことで売上積み増しを見込む。 海外展開支援（ローカライズ支援）">
+                  <div class="project-index">04</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社フリースタイル</p>
+                      <p class="corporate-number">法人番号：7180001058889</p>
+                    </div>
+                    <h3>オバケイドロ2ローカライズ事業</h3>
+                    <p class="description">本事業の目的は、ローカライズ範囲を拡大し、非英語圏ユーザーへ最適化されたプレイ体験を提供することで非英語圏の主要市場（欧州・東アジア）のファミリー層を確実に取り込むことで売上積み増しを見込む。</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/FSgame_official" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="8" data-links="1" data-search="株式会社ボルテージ コンシューマーゲームローカライズ事業 モバイルコンテンツ及びコンシューマーゲームの企画、制作、開発、運営、コンテンツipを用いたイベント・グッズ・映像・音楽の企画、制作、販売等 海外展開支援（ローカライズ支援）">
+                  <div class="project-index">05</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社ボルテージ</p>
+                      <p class="corporate-number">法人番号：7011001036785</p>
+                    </div>
+                    <h3>コンシューマーゲームローカライズ事業</h3>
+                    <p class="description">モバイルコンテンツ及びコンシューマーゲームの企画、制作、開発、運営、コンテンツIPを用いたイベント・グッズ・映像・音楽の企画、制作、販売等</p>
+                    <div class="links">
+                            
+                            <a class="link x-link" href="https://x.com/AmuLit_JP" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="8" data-links="0" data-search="株式会社ヨコヅナゲームズ tactful tactics ターン制戦略ゲームと周回性を持ったダンジョンクローラーを組み合わせたプレイヤー協力型のオンラインゲーム「tactful tactics」を開発し、国内外のpcゲーム市場と家庭用ゲーム機市場へ展開・販売する事業 海外展開支援（ローカライズ支援）">
+                  <div class="project-index">06</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社ヨコヅナゲームズ</p>
+                      <p class="corporate-number">法人番号：1011101080061</p>
+                    </div>
+                    <h3>Tactful Tactics</h3>
+                    <p class="description">ターン制戦略ゲームと周回性を持ったダンジョンクローラーを組み合わせたプレイヤー協力型のオンラインゲーム「Tactful Tactics」を開発し、国内外のPCゲーム市場と家庭用ゲーム機市場へ展開・販売する事業</p>
+                    <p class="no-link">未找到可确认的 Steam / X 页面</p>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="8" data-links="2" data-search="株式会社ライツ・インタラクティブ モノノケの国 自社開発タイトル「モノノケの国」のsteamを起点とした海外展開に向け、翻訳・lqa・ui最適化・表示検証を実施。文化差異に配慮した高品質な多言語版を整備し、北米・欧州・アジア市場での売上拡大とip展開基盤を構築する。 海外展開支援（ローカライズ支援）">
+                  <div class="project-index">07</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社ライツ・インタラクティブ</p>
+                      <p class="corporate-number">法人番号：6030001168324</p>
+                    </div>
+                    <h3>モノノケの国</h3>
+                    <p class="description">自社開発タイトル「モノノケの国」のSteamを起点とした海外展開に向け、翻訳・LQA・UI最適化・表示検証を実施。文化差異に配慮した高品質な多言語版を整備し、北米・欧州・アジア市場での売上拡大とIP展開基盤を構築する。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/2597610/Mononoke_No_Kuni/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/MononokeNoKuni" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+        </div>
+      </section>
+      <section class="menu-section" id="menu-9" data-menu-section="9">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MENU 9</p>
+            <h2>海外展開支援（プロモーション支援）</h2>
+          </div>
+          <div class="section-count">2 项</div>
+        </div>
+        <div class="project-list">
+          
+                <article class="project" data-project data-menu="9" data-links="3" data-search="株式会社アカツキゲームス 怪獣8号 the game anime expo2026への出展 本事業は、アニメ「怪獣8号」を原作としたスマートフォン・pc向けゲーム「怪獣8号 the game」の海外展開を目的とする。 anime expo2026に出展し北米ゲームプレイヤーを中心に本作の宣伝を行い、日本発ipの海外市場における収益最大化と認知拡大を図るものである。 海外展開支援（プロモーション支援）">
+                  <div class="project-index">01</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社アカツキゲームス</p>
+                      <p class="corporate-number">法人番号：9010701041952</p>
+                    </div>
+                    <h3>怪獣8号 THE GAME Anime Expo2026への出展</h3>
+                    <p class="description">本事業は、アニメ「怪獣8号」を原作としたスマートフォン・PC向けゲーム「怪獣8号 THE GAME」の海外展開を目的とする。 Anime Expo2026に出展し北米ゲームプレイヤーを中心に本作の宣伝を行い、日本発IPの海外市場における収益最大化と認知拡大を図るものである。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/3393070/KAIJU_NO_8_THE_GAME/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/Kj8_TheGame" target="_blank" rel="noreferrer">X（日文）</a><a class="link x-link" href="https://x.com/kj8_TheGame_EN" target="_blank" rel="noreferrer">X（英文）</a>
+                          </div>
+                  </div>
+                </article>
+                <article class="project" data-project data-menu="9" data-links="2" data-search="株式会社white owls 自社開発ゲーム『hotel barcelona』の米国中心の海外市場向けプロモーションおよびコミュニティ拡大事業 海外主要市場での本作の認知拡大とファン構築、売上拡大を目的とする。具体的には、国際的なイベントでのプロモーション展開に加え、海外の専門機関と連携したsns広告、discordコミュニティ運用、pc版ストア最適化、インフルエンサーpr等を多角的に展開する。 海外展開支援（プロモーション支援）">
+                  <div class="project-index">02</div>
+                  <div class="project-body">
+                    <div class="project-topline">
+                      <p class="applicant">株式会社White Owls</p>
+                      <p class="corporate-number">法人番号：4120001201688</p>
+                    </div>
+                    <h3>自社開発ゲーム『Hotel Barcelona』の米国中心の海外市場向けプロモーションおよびコミュニティ拡大事業</h3>
+                    <p class="description">海外主要市場での本作の認知拡大とファン構築、売上拡大を目的とする。具体的には、国際的なイベントでのプロモーション展開に加え、海外の専門機関と連携したSNS広告、Discordコミュニティ運用、PC版ストア最適化、インフルエンサーPR等を多角的に展開する。</p>
+                    <div class="links">
+                            <a class="link steam" href="https://store.steampowered.com/app/2286600/HOTEL_BARCELONA/" target="_blank" rel="noreferrer">Steam 页面</a>
+                            <a class="link x-link" href="https://x.com/WhiteOwlsInc" target="_blank" rel="noreferrer">X 页面</a>
+                          </div>
+                  </div>
+                </article>
+        </div>
+      </section>
+      <div class="empty" id="empty">没有符合当前筛选条件的项目。</div>
+    </div>
+
+    <aside class="methodology">
+      <div>
+        <h2>筛选口径</h2>
+        <ul>
+          <li>仅收录 METI 页面在各菜单下明确标注为“ゲーム”的采用项。</li>
+          <li>Menu 4 与 Menu 7 没有“ゲーム”分类采用项，因此正文不设空章节。</li>
+          <li>法人番号与项目说明按 METI 页面原文保留；“ー”表示原页面未列号码。</li>
+        </ul>
+      </div>
+      <div>
+        <h2>外部链接口径</h2>
+        <ul>
+          <li>Steam 仅收录能够与项目名及开发/发行主体相互核对的页面。</li>
+          <li>X 优先收录项目官方账号；没有项目账号时，只在能确认归属时收录开发者或公司官方账号。</li>
+          <li>未找到不等于页面不存在；可能尚未公开、未被检索收录或使用不同名称。</li>
+        </ul>
+      </div>
+    </aside>
+
+    <footer class="footer">本页为公开资料整理，非经济产业省官方再发布页面。外部链接状态以 2026-07-23 的公开检索为准。</footer>
+  </main>
+  <script>
+    const search = document.querySelector("#search");
+    const linksOnly = document.querySelector("#links-only");
+    const filters = [...document.querySelectorAll("[data-menu-filter]")];
+    const projects = [...document.querySelectorAll("[data-project]")];
+    const sections = [...document.querySelectorAll("[data-menu-section]")];
+    const empty = document.querySelector("#empty");
+    let activeMenu = "all";
+
+    function applyFilters() {
+      const query = search.value.trim().toLowerCase();
+      const requireLinks = linksOnly.getAttribute("aria-pressed") === "true";
+      let visibleTotal = 0;
+
+      for (const project of projects) {
+        const menuMatch = activeMenu === "all" || project.dataset.menu === activeMenu;
+        const textMatch = !query || project.dataset.search.includes(query);
+        const linkMatch = !requireLinks || Number(project.dataset.links) > 0;
+        const visible = menuMatch && textMatch && linkMatch;
+        project.hidden = !visible;
+        if (visible) visibleTotal += 1;
+      }
+
+      for (const section of sections) {
+        section.hidden = ![...section.querySelectorAll("[data-project]")].some((project) => !project.hidden);
+      }
+      empty.style.display = visibleTotal ? "none" : "block";
+    }
+
+    search.addEventListener("input", applyFilters);
+    linksOnly.addEventListener("click", () => {
+      const next = linksOnly.getAttribute("aria-pressed") !== "true";
+      linksOnly.setAttribute("aria-pressed", String(next));
+      applyFilters();
+    });
+    for (const filter of filters) {
+      filter.addEventListener("click", () => {
+        activeMenu = filter.dataset.menuFilter;
+        filters.forEach((button) => button.classList.toggle("active", button === filter));
+        applyFilters();
+      });
+    }
+  </script>
+</body>
+</html>
